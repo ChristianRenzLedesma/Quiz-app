@@ -1,0 +1,227 @@
+{
+    "title": "Owasp top 10 and kali linux",
+    "description": "Here is the questions you need to answer each questions consist of 30 seconds to answer. Good Luck!!!",
+    "questions": [
+        {
+            "question": "What is the main purpose of cybersecurity?",
+            "topic": "Web Security",
+            "options": [
+                "To make websites faster",
+                "To protect systems, networks, and data from attacks",
+                "To design web pages",
+                "To create databases"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "What is Kali Linux mainly used for?",
+            "topic": "Kali Linux",
+            "options": [
+                "Video editing",
+                "Office work",
+                "Penetration testing and ethical hacking",
+                "Game development"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "Which organization created the OWASP Top 10?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Microsoft",
+                "Google",
+                "OWASP",
+                "Linux Foundation"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "What is OWASP Juice Shop?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "A real online store",
+                "A training web application with intentional vulnerabilities",
+                "A security antivirus",
+                "A database server"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "Which tool is used to intercept and modify HTTP requests?",
+            "topic": "Kali Linux",
+            "options": [
+                "Wireshark",
+                "SQLMap",
+                "Burp Suite",
+                "Nmap"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "What is the main goal of the OWASP Top 10 project?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "To rank the fastest websites",
+                " To identify the most critical web security risks",
+                " To list the best programming languages",
+                " To create antivirus software"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "In a Broken Access Control vulnerability, what is the main problem?",
+            "topic": "OWASP Top 10",
+            "options": [
+                " Users cannot log in",
+                " Users gain access to resources without permission",
+                "The server shuts down",
+                "Passwords are too long"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "Which scenario is an example of Cryptographic Failure?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Slow database response",
+                "Large file uploads",
+                "Broken website layout",
+                "Passwords stored in plain text"
+            ],
+            "correct": 3
+        },
+        {
+            "question": "SQL Injection is an example of which OWASP category?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Injection",
+                "Security Misconfiguration",
+                "SSRF",
+                "Logging Failure"
+            ],
+            "correct": 0
+        },
+        {
+            "question": "What is the main risk of Injection vulnerabilities?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "System overheating",
+                "Unauthorized database access",
+                "Hard drive failure",
+                "Internet disconnection"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "What is the purpose of using Juice Shop in cybersecurity training?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "To practice hacking in a safe environment",
+                "To sell products online",
+                "To store confidential company data",
+                "To manage employees"
+            ],
+            "correct": 0
+        },
+        {
+            "question": "Which Kali Linux tool can intercept and modify web requests?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Nmap",
+                "Burp Suite",
+                "SQLMap",
+                "Wireshark"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "Which tool is best used for scanning open ports on a network?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "SQLMap",
+                "Wireshark",
+                "Nmap",
+                "Burp Suite"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "What can happen if outdated software components are used in a system?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Attackers can exploit known vulnerabilities",
+                "The system becomes faster",
+                "Security improves automatically",
+                "Users cannot log out"
+            ],
+            "correct": 0
+        },
+        {
+            "question": "Insecure Design refers to:",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Security weaknesses in the system architecture",
+                "Poor internet speed",
+                "Weak computer hardware",
+                "Old operating systems"
+            ],
+            "correct": 0
+        },
+        {
+            "question": "What is a possible result of Authentication Failures?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Faster login system",
+                "Improved monitoring",
+                "Better encryption",
+                "Account takeover by attackers"
+            ],
+            "correct": 3
+        },
+        {
+            "question": "Security Misconfiguration often occurs when:",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Strong passwords are used",
+                "Security logs are monitored",
+                "Default settings remain enabled",
+                "Encryption is applied"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "What is the main purpose of Wireshark?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "To scan databases",
+                "To encrypt passwords",
+                "To analyze network packets",
+                "To detect SQL injection"
+            ],
+            "correct": 2
+        },
+        {
+            "question": "What risk is caused by poor security logging and monitoring?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Faster detection of attacks",
+                "Delayed detection of security breaches",
+                "Improved system performance",
+                "Lower storage usage"
+            ],
+            "correct": 1
+        },
+        {
+            "question": "What does SSRF allow attackers to do?",
+            "topic": "OWASP Top 10",
+            "options": [
+                "Send requests from the server to internal systems",
+                "Delete browser history",
+                "Change website colors",
+                "Encrypt user passwords"
+            ],
+            "correct": 0
+        }
+    ],
+    "created_date": "2026-03-13 05:20:25"
+}
